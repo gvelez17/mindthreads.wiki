@@ -1,4 +1,4 @@
-Next steps:
+*Next steps:*
 
     - sample data
     - front end mockups
@@ -7,19 +7,19 @@ Next steps:
     - mvp feature list
 
 
-MVP features:    
+*MVP features:*    
 
 
-Possible backends:
+*Possible backends:*
 
 firebase
 
 
-Possible frontends:
+*Possible frontends:*
 
 https://ampersandjs.com/
 
-Possible starting/example projects::
+*Possible starting/example projects:*
 
 http://vuejsexamples.com/a-real-time-todo-app-built-w-vue-js-semantic-ui-firebase/
 
