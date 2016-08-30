@@ -8,8 +8,8 @@ To make it useful, we then have rules based on the semantics of what to do with 
 
 The schema should be able to store triples such as::
    thing, relation, semantic (personal tag in my idea web)
-or thing, relation, thing
-or semantic, relation, semantic
+   thing, relation, thing
+   semantic, relation, semantic
 
 Things generally have URIs in the 'real' world of the web, or local storage, or some way of identifying the thing in the actual real world.
 Semantics have URI in 'personal' world may or may not be reachable by anyone else
