@@ -13,6 +13,7 @@
 
 **Design principles:**
      - separation of concerns: UI talks to semantic layer talks to storage layer.  Semantic layer should have no dependencies on the specific UI or storage platforms used.
+     - convention over configuration: do something sensible immediately without the user doing work
  
 
 **Possible backends:**
